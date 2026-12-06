@@ -134,3 +134,7 @@ Enstitü standartlarında kullanılan ve saniyelerle ölçülen otonom orkestras
 `BY: THE ARCHITECT & THE COLLECTIVE`
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
